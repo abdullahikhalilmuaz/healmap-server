@@ -31,7 +31,7 @@ const allowedOrigins = [
   "http://localhost:5174",
   "http://localhost:3000",
   "http://localhost:4173", // vite preview
-  "https://healmap.onrender.com", // your deployed frontend
+  "", // your deployed frontend
 ];
 
 // Add CLIENT_URL if it's set (can be a single URL or comma-separated list)
