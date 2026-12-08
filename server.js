@@ -28,6 +28,7 @@ app.use(cookieParser());
 // Build a whitelist: local dev + deployed frontend(s) + any CLIENT_URL from env
 const allowedOrigins = [
   "http://localhost:5173",
+  "http://localhost:5174",
   "http://localhost:3000",
   "http://localhost:4173", // vite preview
   "https://healmap.onrender.com", // your deployed frontend

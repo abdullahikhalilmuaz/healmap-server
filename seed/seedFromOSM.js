@@ -11,7 +11,11 @@ const User = require("../models/User");
 // ============================================================
 // FAST SETTINGS
 // ============================================================
-const STATES = [{ name: "Kano", iso: "NG-KN" }];
+const STATES = [
+  { name: "Kano", iso: "NG-KN" },
+  { name: "Katsina", iso: "NG-KT" },
+  { name: "Kaduna", iso: "NG-KD" },
+];
 
 const OVERPASS_ENDPOINTS = [
   "https://overpass-api.de/api/interpreter",
